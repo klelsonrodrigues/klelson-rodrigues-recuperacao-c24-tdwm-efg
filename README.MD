@@ -1,5 +1,5 @@
 klelson rodrigues-recuperacao-c24-tdwm-efg
-# SmartTask - Gerenciador de Tarefas 📝
+# SmartTask - Gerenciador de Tarefas 
 
 ## 1. Descrição do Aplicativo
 O **SmartTask** é um aplicativo Android funcional desenvolvido como projeto final da disciplina de Desenvolvimento Android. Ele permite que o usuário gerencie as suas tarefas diárias de forma eficiente, simulando um cenário de desenvolvimento profissional real.
